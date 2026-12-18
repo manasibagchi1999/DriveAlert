@@ -23,7 +23,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p app-source
-          unzip -q DriveAlert-Expanded-Source-Fixed.zip -d app-source
+          unzip -q DriveAlert-Smile-Updated-Source.zip -d app-source
           ls -la app-source/DriveAlert
 
       - name: Setup Gradle
